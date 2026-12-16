@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236">
+<title>手表上的心跳</title>
+<rect width="480" height="236" fill="#e3ddfe"/>
+<path d="M0 190q113-13 195 12t285-35v69H0" fill="#c6b8f4"/>
+<path d="M16 130h118l9-15 15 36 15-71 14 61 10-11h247" stroke="#a198ea" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<g transform="translate(331 116) rotate(15)">
+<rect x="-35" y="-99" width="70" height="199" rx="18" fill="#7862cc"/>
+<path d="M-21-84h42m-42 164h42" stroke="#a698e9" stroke-width="7" stroke-linecap="round"/>
+<rect x="52" y="-18" width="13" height="30" rx="6" fill="#38365c"/>
+<rect x="-57" y="-63" width="114" height="126" rx="34" fill="#f3f1ff" stroke="#38365c" stroke-width="5"/>
+<rect x="-48" y="-54" width="96" height="108" rx="25" fill="#29324c"/>
+<path d="M0 25q-28-19-28-36a16 16 0 0 1 28-10 16 16 0 0 1 28 10Q28 6 0 25" fill="#ff786b"/>
+<path d="M-38 2h24l7-9 8 18 7-13h30" fill="none" stroke="#fff9ec" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M235 40v26m-13-13h26m157 98v20m-10-10h20m10-124v30m-15-15h30" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+</svg>

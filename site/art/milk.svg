@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236">
+<title>青色牧场和一瓶鲜奶</title>
+<rect width="480" height="236" fill="#e1edb8"/>
+<circle cx="382" cy="68" r="44" fill="#ffce55"/>
+<path fill="#fffdf3" d="M259 89q6-10 26-9 10-25 34-12 27-36 60 7 14-2 23 14zM106 140q4-22 26-26 9-28 39-12 13-27 36-9 10-2 15 11h20v36z"/>
+<path fill="#a5c873" d="M0 148q68-33 157-12t148-6q53-27 175-34v140H0z"/>
+<path fill="#639d63" d="M0 121q108-5 204 21t169 8q51-11 107-1v87H0z"/>
+<path fill="#b5d46d" d="M0 192q97-17 172-12c146 16 168-60 308-52v108H0z"/>
+<path fill="#358264" d="M0 224q109-51 259-22t221-40v74H0z"/>
+<path d="M0 170q95 14 150 3m-51-20v40m-23-44v41m-27-48v44m-27-48v43m102-27v38" stroke="#fff9dc" stroke-width="8" fill="none"/>
+<g transform="translate(331 124) rotate(9)">
+<path d="M-23-64v22q0 7-11 17t-11 23v63q0 13 13 13h64q13 0 13-13V-2q0-13-11-23T23-42v-22z" fill="#fffdf5" stroke="#174c41" stroke-width="5"/>
+<rect x="-29" y="-80" width="58" height="18" rx="6" fill="#ff8051" stroke="#174c41" stroke-width="5"/>
+<path fill="#41ae96" d="M-42-2h84v52h-84z"/>
+<path fill="#fffdf5" d="M0 5q-15 17-15 24a15 15 0 0 0 30 0Q15 22 0 5"/>
+<path d="M-32-14l8-10m54 83-1 0" stroke="#bce2d2" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g fill="#fff8d5"><circle cx="245" cy="184" r="5"/><circle cx="229" cy="195" r="3"/><circle cx="397" cy="175" r="5"/><circle cx="410" cy="182" r="3"/></g>
+</svg>

@@ -1,0 +1,41 @@
+name: Publish seven-day family radio
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Assemble the seven-day site with its original synthetic samples
+        run: |
+          set -eu
+          curl --fail --silent --show-error --location --retry 3 \
+            'https://github.com/Shark7755/jian-shijie/releases/download/week-0.5.1/radio-week-051.zip' -o samples.zip
+          echo 'c8abe96835817aa901b5d05d39c1c3d0c51bbefc1a1ac09f9f67371816c16463  samples.zip' | sha256sum --check
+          unzip -q samples.zip -d site
+          cp LICENSE NOTICE site/
+          test "$(find site/samples -name '*.mp3' | wc -l)" -eq 54
+          test "$(find site/art -name '*.svg' | wc -l)" -eq 16
+          test "$(wc -c <site/index.html)" -lt 500000
+          grep -q 'const radioData=' site/index.html
+          node --check site/feedback.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: publish

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" fill="none">
+<title>阳光下的帆船与海浪</title>
+<!-- SPDX-License-Identifier: Apache-2.0 · 一周电台配色，沿用选听版帆船插图 -->
+<defs>
+ <path id="g" d="M0 0Q7 -3 13 3Q15 -4 23 -6" stroke="#b7d3e2" stroke-linecap="round" stroke-width="2.6"/>
+ <path id="wave" d="M0 0q8 6 16 0q8 6 16 0" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+</defs>
+<path fill="#234960" d="M0 0h480v236H0z"/>
+<circle cx="376" cy="73" r="44" fill="#f3bf72"/>
+<path fill="#cedbe5" d="M264 90q1-8 13-9 5-12 20-9 19-32 44-5 19-5 26 10 14-1 16 13zM424 49q3-9 13-9 11-21 32-10 4-9 13-11v30zM104 120q4-7 14-8 7-14 23-10 18-21 36 2 15-1 17 10 12-1 16 6z"/>
+<path d="M0 147l85-21q34-4 74 9t71 10q56-14 70-10 71 10 97-11 38-25 83-20v68H0" fill="#709caf"/>
+<path d="M0 146q46-14 108-3t77 5q81-17 163 0 51-2 77-16 35-13 55-12v57H0" fill="#478399"/>
+<path fill="#368399" d="M0 153h480v83H0z"/>
+<path d="M367 154h45m-36 6h50m-24 8h32m-48 5h31M145 162h37m30-5h24m-59 13h21m78 4h27" stroke="#e2ffed" stroke-width="3" stroke-linecap="round"/>
+<use href="#g" transform="translate(239 39) rotate(-8)"/>
+<use href="#g" transform="translate(283 49) rotate(12) scale(.66)"/>
+<use href="#g" transform="translate(222 78) scale(.54)"/>
+<use href="#g" transform="translate(411 107) rotate(-4) scale(.68)"/>
+<g transform="translate(343 164) rotate(6)">
+<path d="M-1 4v-107" stroke="#184c4e" stroke-width="4" stroke-linecap="round"/>
+<path fill="#f56d40" d="M-3-105l-34 7 34 8z"/>
+<path fill="#fffdf3" d="M-6-85Q-16-54-65-5l59-2z"/>
+<path fill="#ffe2a1" d="M-6-85q-3 39-21 79l21-1z"/>
+<path fill="#fffaf0" d="M4-86Q48-58 55-8H4Z"/>
+<path d="M4-53Q30-44 47-35L51-24Q24-35 4-37z" fill="#ff7945"/>
+<path fill="#234a4d" d="M-66 0H63l-22 20h-89z"/>
+<path fill="#ff8b49" d="M-66 0H63l-5 6H-61Z"/>
+<path stroke="#fff9dc" stroke-width="4" d="M-27 12h5m8 0h5m8 0h5"/>
+</g>
+<path d="M0 171c69 3 98 37 191 6 65-19 139 18 179 11 46-9 79-31 110-24v72H0Z" fill="#2f6880"/>
+<path d="M0 207c59-32 97-8 163-1 66 8 104-25 176-6 79 21 99-20 141-17v53H0Z" fill="#184f69"/>
+<path d="M0 216c101-11 103 20 203 4 131-21 124 30 277-9v25H0Z" fill="#163c55"/>
+<g color="#94e9dc"><use href="#wave" x="202" y="185"/><use href="#wave" x="393" y="197"/><use href="#wave" x="134" y="214"/></g>
+<g color="#4fc6b4"><use href="#wave" x="265" y="210"/><use href="#wave" x="326" y="226"/></g>
+<g stroke="#edfffb" stroke-width="3" stroke-linecap="round"><path d="M277 187q14-5 27-1m62 1 11-1m40-6 9-2M257 124l30-1m-20 6h6"/></g>
+</svg>
