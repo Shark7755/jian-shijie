@@ -32,6 +32,8 @@ jobs:
           test "$(wc -c <site/index.html)" -lt 500000
           grep -q 'const radioData=' site/index.html
           node --check site/feedback.js
+          node bundle.cjs dist
+          cp dist/index.html site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
